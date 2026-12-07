@@ -1,0 +1,13 @@
+{
+  "name": "harness",
+  "displayName": "Harness (희영)",
+  "version": "0.1.0",
+  "description": "Orchestrator harness: task sizing, role delegation to subagents, critical re-review, token economy, project records, and a gated update review.",
+  "author": {
+    "name": "huiyeong-J",
+    "url": "https://github.com/huiyeong-J"
+  },
+  "repository": "https://github.com/huiyeong-J/claude-harness",
+  "license": "MIT",
+  "keywords": ["orchestration", "review", "token-efficiency", "project-log"]
+}

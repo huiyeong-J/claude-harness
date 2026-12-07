@@ -1,0 +1,18 @@
+{
+  "name": "huiyeong",
+  "owner": {
+    "name": "huiyeong-J",
+    "url": "https://github.com/huiyeong-J"
+  },
+  "metadata": {
+    "description": "희영의 개인 Claude 하네스 마켓플레이스"
+  },
+  "plugins": [
+    {
+      "name": "harness",
+      "source": "./plugins/harness",
+      "description": "머리 역할(작업 분해·역할 분담·통합), 객관적 재검토, 토큰 절약, 프로젝트 기록, 하네스 업데이트 점검",
+      "category": "productivity"
+    }
+  ]
+}

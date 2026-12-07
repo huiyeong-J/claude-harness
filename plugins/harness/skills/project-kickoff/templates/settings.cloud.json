@@ -1,0 +1,10 @@
+{
+  "extraKnownMarketplaces": {
+    "huiyeong": {
+      "source": { "source": "github", "repo": "huiyeong-J/claude-harness" }
+    }
+  },
+  "enabledPlugins": {
+    "harness@huiyeong": true
+  }
+}
