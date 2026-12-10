@@ -2,6 +2,20 @@
 
 형식: [Keep a Changelog](https://keepachangelog.com/ko/1.1.0/). 플러그인 버전은 `plugins/harness/.claude-plugin/plugin.json`의 `version`과 맞춥니다.
 
+## [0.2.0] - 2026-12-10
+### Added
+- `architect` 스킬(프로젝트 설계자): 유형·크기·품질 모드·완료 기준 판정 → 구성안 1장 → "확정" → 적용·기록·회고
+- `CATALOG.md`, 프리셋 4종(coding, docs, life-ops, content), 라이브러리 5종(spec-writing, karpathy-guidelines, doc-quality, ops-safety, content-brief) — 선택될 때만 로드
+- `library-intake` 스킬: 사용자 자료 검토·점수·변환·등록
+- 품질 모드 lite/standard/max, 플러그인 설정 `quality_default`(Claude Code `/config`), 세션 시작 시 기본값·프로젝트 값 주입
+- docs/USAGE.md
+### Changed
+- HARNESS.md: 품질 모드, architect 입구, "만들기 전 사다리", 결과물 끝 위험 한 줄
+- planner: "단계 → 검증" 형식 / implementer: 외과적 수정 원칙 (Karpathy 가이드라인)
+- orchestrate: 품질 모드별 검토 강도 / project-kickoff: architect의 적용 단계로 축소
+- harness-update: karpathy 원본 추적, 계정 플러그인·라이브러리 사용률 점검
+- 계정 지침: architect 시작, 품질 기본값 줄
+
 ## [0.1.0] - 2026-12-07
 ### Added
 - 마켓플레이스 `huiyeong`, 플러그인 `harness`

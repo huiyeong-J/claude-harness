@@ -1,13 +1,13 @@
 ---
 name: project-kickoff
-description: Set up a new or existing project for the harness — a lean CLAUDE.md, .claude/settings.json with secret-file deny rules, and docs/ records (PROGRESS, DECISIONS, CHANGELOG, SESSION_LOG). Use when starting a project, "프로젝트 시작", "하네스 적용", or /project-kickoff.
+description: Create the project files for the harness — a lean CLAUDE.md, .claude/settings.json with secret-file deny rules, and docs/ records. Normally run by the architect after "확정"; use directly only when the user asks just for these files (/project-kickoff).
 ---
 
 # Project kickoff
 
 Templates live next to this file: `${CLAUDE_PLUGIN_ROOT}/skills/project-kickoff/templates/`.
 
-## 1. Ask (one message, max 3 questions, with a recommended default each)
+## 1. Ask (skip anything the architect already collected; otherwise one message, max 3 questions, with a recommended default each)
 1. 목적 — what the project is for, in one line, and what "done" looks like.
 2. 검증 명령 — the test/build/lint command (or "none yet").
 3. 금지·주의 — folders, files, or actions Claude must never touch.

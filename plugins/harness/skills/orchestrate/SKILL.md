@@ -40,8 +40,9 @@ Merge results yourself. Resolve conflicts between role outputs explicitly; never
 
 ## 5. Verify
 - Run the acceptance criteria. Code: `verification-loop` or the project's test/build command.
-- L work: **critic** reviews against the original requirements in a fresh context. Fix [치명]/[중요] items before delivery.
+- Review depth follows the quality mode (see `architect` §6): lite = self-check; standard = **critic** on L work; max = critic on M and L plus `council` for key trade-offs. The critic reviews against the original requirements in a fresh context. Fix [치명]/[중요] items before delivery.
 - Contested decisions with several valid paths: `council`.
+- End the deliverable with one line: skipped / not verified / main risk.
 
 ## 6. Record and report
 - If docs/ exists: **recorder** (or `project-log`) updates PROGRESS, DECISIONS, CHANGELOG.

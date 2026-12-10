@@ -4,7 +4,7 @@
 
 | 구성 요소 | 채팅(웹·데스크톱·모바일) | Cowork | Claude Code |
 |---|---|---|---|
-| 스킬 (orchestrate, critical-review, project-log, harness-update, project-kickoff + ECC 5종) | ✅ | ✅ | ✅ |
+| 스킬 (architect, orchestrate, critical-review, project-log, library-intake, harness-update, project-kickoff + ECC 5종) | ✅ | ✅ | ✅ |
 | 서브에이전트 6종 (planner·researcher·explorer·implementer·critic·recorder) | ✗ (스킬이 순차 단계로 대체) | ✅ | ✅ |
 | 훅 (핵심 규칙 주입, 위험 명령 차단, 비밀파일 보호, 세션 로그) | ✗ | ✅ | ✅ |
 | 계정 지침 (account/instructions-for-claude.md) | ✅ | ✅ | ✗ (훅이 HARNESS.md로 대체) |
@@ -24,7 +24,7 @@
 - 확인: 새 세션에서 `/context` → 하네스 규칙이 보이는지, `/hooks` → harness 훅 4개가 보이는지 확인합니다.
 
 ## 4단계 — 프로젝트마다
-프로젝트 폴더에서 Claude Code를 열고 `/harness:project-kickoff` 실행 → CLAUDE.md, .claude/settings.json, docs/ 기록 파일이 생깁니다. 이후 세션은 docs/PROGRESS.md 앞부분을 자동으로 읽고 시작합니다.
+프로젝트 폴더에서 Claude Code를 열고 목표를 말하거나 `/harness:architect`를 실행 → 구성안 1장 → "확정" → CLAUDE.md, docs/ 기록, 필요한 라이브러리 항목이 자동으로 만들어집니다. 이후 세션은 docs/PROGRESS.md 앞부분을 자동으로 읽고 시작합니다. 자세한 사용법: [USAGE.md](USAGE.md)
 
 ## 5단계 — 모바일에서 저장소 작업(Claude Code 클라우드 세션)
 클라우드 세션은 PC에 설치한 플러그인을 읽지 않습니다. 해당 프로젝트의 `.claude/settings.json`에 `templates/settings.cloud.json` 내용을 병합해 커밋하세요. 비공개 저장소를 클라우드 환경이 복제하지 못하면 플러그인이 빠진 채 시작하므로, 그때는 저장소 접근 권한을 확인합니다.
@@ -39,6 +39,16 @@
 ## 선택 — 옵시디언 / 노션
 - **옵시디언(무료, MCP 불필요):** 이 저장소나 프로젝트 저장소를 PC에 clone → 옵시디언에서 폴더를 vault로 열기 → 커뮤니티 플러그인 *Obsidian Git*으로 자동 pull/push. 기록이 순수 Markdown이라 그대로 보입니다.
 - **노션:** 이미 연결되어 있습니다. 인수인계 요약을 공유용으로 올리고 싶을 때만 "노션에 저장해줘"라고 요청하세요. 원본은 GitHub에 둡니다.
+
+## 선택 — PC에 하네스 저장소 받아 두기 (내 자료 등록용)
+`library-intake`로 만든 항목을 저장소에 반영하려면 PC에 한 번 clone해 둡니다.
+```powershell
+git clone https://github.com/huiyeong-J/claude-harness $HOME\claude-harness
+```
+이후 그 폴더에서 `claude`를 열고 "라이브러리에 추가해줘"라고 요청합니다. 사용법은 [USAGE.md](USAGE.md)를 참고하세요.
+
+## 품질 모드 기본값
+Claude Code에서 `/config` → harness의 **품질 모드 기본값**(lite / standard / max)을 고릅니다. 채팅·모바일은 계정 지침의 `Default quality mode` 줄을 바꿉니다.
 
 ## 업데이트 받기
 플러그인은 `plugin.json`의 `version`에 고정됩니다. 새 버전을 push하면 claude.ai에서 마켓플레이스를 다시 동기화(또는 Claude Code 재시작)할 때 반영됩니다. 매월 예약 작업이 `docs/updates/`에 점검 보고서를 올리며, 승인한 항목만 반영합니다.

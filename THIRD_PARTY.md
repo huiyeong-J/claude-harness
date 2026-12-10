@@ -8,6 +8,9 @@
 | verification-loop | 〃 | 〃 | 〃 |
 | skill-scout | 〃 | 〃 | 〃 |
 | mcp-dependency-review | 〃 | 〃 | 〃 |
+| library/karpathy-guidelines.md (architect library) | forrestchang/andrej-karpathy-skills (via fork huiyeong-J/andrej-karpathy-skills) | 2c60614 (2026-04-20) | MIT (declared in upstream README and SKILL.md frontmatter; upstream has no LICENSE file) |
+
+Ideas adapted (not copied): ECC agent-sort (DAILY vs LIBRARY), lean context profile and skill-triggers (catalog design); ponytail's "ladder" and intensity levels (build ladder, quality modes).
 
 To update: compare the fork/upstream at a newer commit, read the diff, then copy and bump this table (see the harness-update skill).
 

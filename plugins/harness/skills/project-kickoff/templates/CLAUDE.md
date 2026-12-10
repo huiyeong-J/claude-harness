@@ -2,6 +2,9 @@
 
 <한 줄 목적. "완료"의 정의.>
 
+- Preset: <coding | docs | life-ops | content>
+- Quality: <lite | standard | max>
+
 ## Commands
 - Build: `<command>`
 - Test: `<command>`

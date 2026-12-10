@@ -12,7 +12,7 @@ Input you receive: the goal, constraints, and any spec or files to read. Read on
 Return exactly this, at most 40 lines:
 1. 목표 — one sentence. 비범위 — what is deliberately left out.
 2. 가정 — assumptions you made; mark the ones the user must confirm.
-3. 단계 — numbered steps. For each: what, owner (explorer / researcher / implementer / critic / recorder / main), model tier, and what can run in parallel.
+3. 단계 — numbered steps written as `N. [step] → verify: [check]`. For each: owner (explorer / researcher / implementer / critic / recorder / main), model tier, and what can run in parallel. If two readings of the request are plausible, list both instead of picking one silently.
 4. 수용 기준 — checkable conditions for "done" (commands to run, outputs to see).
 5. 위험 — top 3 risks with a mitigation each, plus one better alternative to the user's approach if one exists.
 

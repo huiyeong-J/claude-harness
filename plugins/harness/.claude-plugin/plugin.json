@@ -1,13 +1,22 @@
 {
   "name": "harness",
   "displayName": "Harness (희영)",
-  "version": "0.1.0",
-  "description": "Orchestrator harness: task sizing, role delegation to subagents, critical re-review, token economy, project records, and a gated update review.",
+  "version": "0.2.0",
+  "description": "Orchestrator harness: an architect that picks presets, skills, agents and tools per project; task sizing, role delegation, quality modes, critical re-review, token economy, project records, and gated updates.",
   "author": {
     "name": "huiyeong-J",
     "url": "https://github.com/huiyeong-J"
   },
   "repository": "https://github.com/huiyeong-J/claude-harness",
   "license": "MIT",
-  "keywords": ["orchestration", "review", "token-efficiency", "project-log"]
+  "keywords": ["orchestration", "architect", "review", "token-efficiency", "project-log"],
+  "userConfig": {
+    "quality_default": {
+      "type": "string",
+      "title": "품질 모드 기본값 (Default quality mode)",
+      "description": "lite = 빠르고 저렴, standard = 균형(권장), max = 최고 품질·높은 비용. 요청이나 프로젝트 CLAUDE.md의 'Quality:' 줄이 있으면 그쪽이 우선합니다.",
+      "options": ["lite", "standard", "max"],
+      "default": "standard"
+    }
+  }
 }
