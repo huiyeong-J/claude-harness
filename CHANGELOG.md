@@ -2,6 +2,10 @@
 
 형식: [Keep a Changelog](https://keepachangelog.com/ko/1.1.0/). 플러그인 버전은 `plugins/harness/.claude-plugin/plugin.json`의 `version`과 맞춥니다.
 
+## [0.2.1] - 2026-12-10
+### Changed
+- architect: 구성안에서 품질 모드를 매번 사용자가 선택(추천 모드 표시, "확정"만 하면 추천 모드). 요청에 모드를 적은 경우는 묻지 않음
+
 ## [0.2.0] - 2026-12-10
 ### Added
 - `architect` 스킬(프로젝트 설계자): 유형·크기·품질 모드·완료 기준 판정 → 구성안 1장 → "확정" → 적용·기록·회고

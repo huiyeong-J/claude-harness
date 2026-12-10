@@ -18,7 +18,7 @@ Goal: the user brings a goal (and maybe files); you choose everything else so th
   | `presets/docs.md` | report, plan, proposal, guide, letter, research write-up, comparison |
   | `presets/life-ops.md` | Todoist, Notion, schedule, routine, tasks, reminders, shared projects |
   | `presets/content.md` | slides, poster, SNS post, thumbnail, video, Canva, visual design |
-- Quality mode — first match wins: the user's words ("최고 퀄리티" → max, "가볍게/빨리" → lite) > `Quality:` line in the project CLAUDE.md > the user's default `${user_config.quality_default}` > standard. If that placeholder appears unreplaced (chat), use the account instructions' default, else standard. Irreversible or published work: suggest max.
+- Quality mode — first match wins: the user's words ("최고 퀄리티" → max, "가볍게/빨리" → lite) > `Quality:` line in the project CLAUDE.md > the user's default `${user_config.quality_default}` > standard. If that placeholder appears unreplaced (chat), use the account instructions' default, else standard. This gives the **recommended** mode; the user still chooses it on the card (§4) unless they named a mode in this request. Recommend max for irreversible or published work, lite for quick throwaway work.
 
 ## 2. Done criteria
 Write 2–5 checkable criteria using `library/spec-writing.md`. A criterion must say how it will be checked (command, test, checklist, the user's review). Ask the user only what would be expensive to guess wrong — max 3 questions, each with options and a recommendation.
@@ -34,7 +34,8 @@ Prefer fewer items. Every selected item needs a one-line reason tied to this pro
 
 ## 4. Present the setup card (one message, then stop)
 ```
-[구성안] <프로젝트> — 유형: <preset>(+보조) / 크기: M|L / 품질: lite|standard|max
+[구성안] <프로젝트> — 유형: <preset>(+보조) / 크기: M|L
+품질 선택: ① lite — 빠르고 저렴 ② standard — 균형 ③ max — 최고 품질, 비용 높음 → 추천: <mode> (<이유 한 줄>)
 완료 기준: ① … ② … ③ …
 역할: <agent(model) → …>  (채팅에서는 단계로 순차 진행)
 켤 것: <installed skills> + 라이브러리: <items>  — 이유 한 줄씩
@@ -42,7 +43,8 @@ Prefer fewer items. Every selected item needs a one-line reason tied to this pro
 안 쓰는 것: <notable item> — <why, one line>
 프로젝트에 추가될 파일: <N개: CLAUDE.md, docs/…, .claude/skills/<id>/ …> (커밋 대상)
 예상 비용: 낮음|중간|높음 · 기록: <docs/ path or "채팅 인수인계">
-질문(있으면 ≤3): …
+질문(있으면 ≤2, 품질 선택 포함 ≤3): …
+→ 품질은 번호나 이름으로 답해 주세요. "확정"만 하시면 추천 모드로 진행합니다.
 → "확정" 하시면 적용합니다. 바꿀 항목만 말씀하셔도 됩니다.
 ```
 
